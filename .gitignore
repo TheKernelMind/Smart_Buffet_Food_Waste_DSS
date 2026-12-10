@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# Local predictions and measured waste should not be committed.
+data/*.sqlite3
+*.sqlite3-journal
+.idea/
+.ipynb_checkpoints/

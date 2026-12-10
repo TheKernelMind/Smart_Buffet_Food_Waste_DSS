@@ -1,0 +1,14 @@
+[theme]
+primaryColor = "#217A66"
+backgroundColor = "#FCFDFC"
+secondaryBackgroundColor = "#F1F5F3"
+textColor = "#152821"
+font = "sans serif"
+[server]
+headless = true
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
